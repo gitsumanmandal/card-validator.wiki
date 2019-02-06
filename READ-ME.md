@@ -41,7 +41,7 @@ One can use this tool for above mentioned purpose as well as for education of Fu
 ![App Screen 1](https://github.com/gitsumanmandal/card-validator/blob/master/screen-shots/app-screen-1.PNG)
 
 ## Screen shot 2
-![App Screen 1](https://github.com/gitsumanmandal/jcard-validator/blob/master/screen-shots/app-screen-2.PNG)
+![App Screen 2](https://github.com/gitsumanmandal/card-validator/blob/master/screen-shots/app-screen-2.PNG)
 
 # Author
 Suman Mandal
