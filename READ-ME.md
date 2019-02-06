@@ -1,4 +1,5 @@
 # card-validator
+An application to validate credit card numbers which is basically an implementation of Luhn Algorithm
 
 # Description
 User can generate a JSON or YAML structure just putting key/values in a user friendly interface. This tool eases the load of creating complex JSON/YAML objects manually by coding, and just using the interface one can easily achieve it. The objects are also stored in local repository for future use.<br/>
@@ -19,7 +20,7 @@ OR
 
 use the git clone command to clone it to a particular folder (for now, let's place it in DEMO folder), such as-
 
-`git clone https://github.com/gitsumanmandal/json-yaml-generator DEMO_folder_path`
+`git clone https://github.com/gitsumanmandal/card-validator DEMO_folder_path`
 
 and then run the below commands -
 
@@ -31,10 +32,10 @@ Then hit `localhost:5000\workspace\entrypoint-view` into any browser to launch t
 
 # Prerequisite
 1. You must have installed NODE JS
-2. replace all the occurrence of `https://json-yaml-generator.herokuapp.com` to `localhost:5000`. The GIT code is deployed in heroku, hence you need to change the host details. Remember, in your case, the localhost PORT may differ (5000 is hard coded). Please see app.js for HOST PORT configuration
+2. replace all the occurrence of `https://card-validator.herokuapp.com` to `localhost:5000`. The GIT code is deployed in heroku, hence you need to change the host details. Remember, in your case, the localhost PORT may differ (5000 is hard coded). Please see app.js for HOST PORT configuration
 
 # Deployed Live
-You may find the deployed product [HERE](https://json-yaml-generator.herokuapp.com/workspace/entrypoint-view/) <br/>
+You may find the deployed product [HERE](https://card-validator.herokuapp.com/workspace/entrypoint-view/) <br/>
 This is a Free Heroku App Server
 
 # Summary
@@ -42,16 +43,10 @@ One can use this tool for above mentioned purpose as well as for education of Fu
 
 # Screen Shots
 ## Screen shot 1
-![App Screen 1](https://github.com/gitsumanmandal/json-yaml-generator/blob/master/screen-shots/app-screen-1.PNG)
+![App Screen 1](https://github.com/gitsumanmandal/card-validator/blob/master/screen-shots/app-screen-1.PNG)
 
 ## Screen shot 2
-![App Screen 1](https://github.com/gitsumanmandal/json-yaml-generator/blob/master/screen-shots/app-screen-2.PNG)
-
-## Screen shot 3
-![App Screen 1](https://github.com/gitsumanmandal/json-yaml-generator/blob/master/screen-shots/app-screen-3.PNG)
-
-## Screen shot 4
-![App Screen 1](https://github.com/gitsumanmandal/json-yaml-generator/blob/master/screen-shots/app-screen-4.PNG)
+![App Screen 1](https://github.com/gitsumanmandal/jcard-validator/blob/master/screen-shots/app-screen-2.PNG)
 
 # Author
 Suman Mandal
