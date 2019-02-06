@@ -1,5 +1,4 @@
 # card-validator
-Application to generate JSON and YAML and keep in repository to be updated. For advanced developers, it's purpose is to generate playbook for ansible tasking and keep track of tasks
 
 # Description
 User can generate a JSON or YAML structure just putting key/values in a user friendly interface. This tool eases the load of creating complex JSON/YAML objects manually by coding, and just using the interface one can easily achieve it. The objects are also stored in local repository for future use.<br/>
